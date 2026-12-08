@@ -35,3 +35,6 @@ Thumbs.db
 
 # Local database configuration
 **/application-local.properties
+
+# Unused root-level package lock
+/package-lock.json
