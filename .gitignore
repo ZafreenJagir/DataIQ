@@ -1,0 +1,37 @@
+# Dependencies
+**/node_modules/
+
+# Build files
+**/dist/
+**/target/
+**/build/
+
+# Uploaded datasets and generated storage
+**/dataiq-storage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local Spring Boot configuration
+**/src/main/resources/application.properties
+
+# Local database configuration
+**/application-local.properties

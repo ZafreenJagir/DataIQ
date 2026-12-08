@@ -1,0 +1,248 @@
+
+.reports-page {
+  padding: 28px;
+  color: var(--text-primary, #1e293b);
+}
+
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.reports-eyebrow {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.reports-header h1 {
+  margin: 8px 0;
+  font-size: 29px;
+  font-weight: 700;
+}
+
+.reports-header p,
+.reports-section-heading p,
+.reports-section-title p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.reports-header-icon,
+.reports-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  color: #4f46e5;
+  border-radius: 12px;
+}
+
+.reports-header-icon {
+  width: 58px;
+  height: 58px;
+}
+
+.reports-dataset-card {
+  padding: 24px;
+  margin-bottom: 32px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+}
+
+.reports-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.reports-icon-box {
+  width: 42px;
+  height: 42px;
+}
+
+.reports-section-heading h2,
+.reports-section-title h2 {
+  margin: 0 0 5px;
+  font-size: 17px;
+}
+
+.reports-dataset-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.reports-dataset-card select {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: var(--card-bg, #ffffff);
+  color: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.reports-dataset-card select:focus {
+  border-color: #6366f1;
+}
+
+.reports-selected-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  color: #15803d;
+  font-size: 13px;
+}
+
+.reports-section-title {
+  margin-bottom: 20px;
+}
+
+.reports-export-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.reports-export-card {
+  padding: 24px;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reports-export-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+}
+
+.export-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  margin-bottom: 18px;
+}
+
+.pdf-icon {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.csv-icon {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+.summary-icon {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.decision-icon {
+  color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.reports-export-card h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.reports-export-card p {
+  min-height: 62px;
+  margin: 0 0 20px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.reports-export-card button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reports-export-card button:hover {
+  background: #4338ca;
+}
+
+.reports-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 16px;
+  border: 1px solid #fed7aa;
+  border-radius: 9px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-size: 13px;
+}
+
+.reports-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 20px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 12px;
+  background: var(--card-bg, #ffffff);
+  color: #475569;
+}
+
+.reports-note > svg {
+  flex-shrink: 0;
+  color: #0d9488;
+}
+
+.reports-note h3 {
+  margin: 0 0 6px;
+  color: var(--text-primary, #1e293b);
+  font-size: 14px;
+}
+
+.reports-note p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 16px;
+  }
+
+  .reports-export-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reports-header h1 {
+    font-size: 24px;
+  }
+}
